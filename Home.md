@@ -7,7 +7,7 @@ Welcome to the kalmanfilter wiki!
     \sum_{n=2}^{N} ln p(z_{n}|z_{n-1},F,Q)+
     \sum_{n=1}^{N} ln p(x_{n}|z_{n},H,R) 
 
-- ln Normal(x|\mu,\Sigma) = - D/2 ln(2 \pi) -1/2 (x- \mu) \Sigma^{-1}(x- \mu)
+- ln Normal(x|\mu,\Sigma) = - D/2 ln(2 * \pi) -1/2 (x- \mu) \Sigma^{-1}(x- \mu)
 
 # reference
 - https://users.aalto.fi/~ssarkka/pub/cup_book_online_20131111.pdf

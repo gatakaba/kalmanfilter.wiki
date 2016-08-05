@@ -1,4 +1,9 @@
 Welcome to the kalmanfilter wiki!
 
+.. math::
+
+   (a + b)^2  &=  (a + b)(a + b) \\
+              &=  a^2 + 2ab + b^2
+
 # reference
 * https://users.aalto.fi/~ssarkka/pub/cup_book_online_20131111.pdf
